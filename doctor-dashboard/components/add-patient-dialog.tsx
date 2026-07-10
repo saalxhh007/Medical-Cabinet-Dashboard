@@ -46,7 +46,7 @@ export function AddPatientDialog({ open, onOpenChange }: AddPatientDialogProps) 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
     
-    axios.post(`${apiUrl}/api/v1/patient`, formData)
+    axios.post(`${apiUrl}api/v1/patient`, formData)
       .then((response) => {
         toast.success("Patient Added!")
       })
